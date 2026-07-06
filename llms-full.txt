@@ -1,0 +1,41 @@
+# Geotechnik — Reutlingen
+
+> Geotechnical engineering services in Reutlingen, Deutschland.
+
+## Services
+- [Anker](https://reutlingen.geotechnik.vip/anker/)
+- [Atterberg Grenzen](https://reutlingen.geotechnik.vip/atterberg-grenzen/)
+- [Aushub](https://reutlingen.geotechnik.vip/aushub/)
+- [Aushub Monitoring](https://reutlingen.geotechnik.vip/aushub-monitoring/)
+- [Bodenplatten](https://reutlingen.geotechnik.vip/bodenplatten/)
+- [Bodenverbesserung](https://reutlingen.geotechnik.vip/bodenverbesserung/)
+- [Cbr Strasse](https://reutlingen.geotechnik.vip/cbr-strasse/)
+- [Erdbebenisolierung](https://reutlingen.geotechnik.vip/erdbebenisolierung/)
+- [Flexibler Belag](https://reutlingen.geotechnik.vip/flexibler-belag/)
+- [Geophysik](https://reutlingen.geotechnik.vip/geophysik/)
+- [Grundungen](https://reutlingen.geotechnik.vip/grundungen/)
+- [Hange](https://reutlingen.geotechnik.vip/hange/)
+- [In Situ Durchlassigkeit](https://reutlingen.geotechnik.vip/in-situ-durchlassigkeit/)
+- [Korngrossenanalyse](https://reutlingen.geotechnik.vip/korngrossenanalyse/)
+- [Labor](https://reutlingen.geotechnik.vip/labor/)
+- [Labor In Situ](https://reutlingen.geotechnik.vip/labor-in-situ/)
+- [Masw](https://reutlingen.geotechnik.vip/masw/)
+- [Pfahle](https://reutlingen.geotechnik.vip/pfahle/)
+- [Plattendruckversuch](https://reutlingen.geotechnik.vip/plattendruckversuch/)
+- [Ruttelverdichtung](https://reutlingen.geotechnik.vip/ruttelverdichtung/)
+- [Schurfgruben](https://reutlingen.geotechnik.vip/schurfgruben/)
+- [Seismik](https://reutlingen.geotechnik.vip/seismik/)
+- [Seismische Mikrozonierung](https://reutlingen.geotechnik.vip/seismische-mikrozonierung/)
+- [Starrer Belag](https://reutlingen.geotechnik.vip/starrer-belag/)
+- [Strassenbau](https://reutlingen.geotechnik.vip/strassenbau/)
+- [Tiefe Aushube](https://reutlingen.geotechnik.vip/tiefe-aushube/)
+- [Triaxialversuch](https://reutlingen.geotechnik.vip/triaxialversuch/)
+- [Untersuchung](https://reutlingen.geotechnik.vip/untersuchung/)
+- [Widerstand](https://reutlingen.geotechnik.vip/widerstand/)
+
+## Contact
+- Website: https://reutlingen.geotechnik.vip/
+
+## About
+This site provides geotechnical engineering services in Reutlingen, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
